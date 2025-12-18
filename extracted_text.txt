@@ -1,0 +1,349 @@
+
+
+ Page 1 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+ 
+ 
+TERMS OF REFERENCE (TOR)  
+ 
+For the provision of services relating to 
+Preparation of Programme Website and Coffee Knowledge Platform 
+ 
+01/12/2025 
+ 
+ 
+1. General background information 
+The United Nations Industrial Development Organization (UNIDO) is the specialized agency of the United Nations that promotes industrial development for 
+poverty reduction, inclusive globalization and environmental sustainability. 
+UNIDO’s mission, as described in the Lima Declaration adopted at the fifteenth session of the UNIDO General Conference in 2013, is to promote and accelerate 
+Inclusive and Sustainable Industrial Development (ISID) with programmatic focus structured in four strategic priorities: creating shared prosperity, advancing 
+economic competitiveness, safeguarding the environment, and strengthening knowledge and institutions. 
+Bidders are encouraged to familiarize themselves with typical UNIDO operations by visiting www.unido.org. For information on ongoing technical cooperation 
+projects, please use the UNIDO SAP Project ID provided in the footnote to search on the UNIDO Compass platform at https://compass.unido.org, using the 
+search bar in the top right corner of the webpage.  
+ 
+
+ Page 2 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+2. Objective of the project 
+Coffee is a global cash crop, produced in over 50 countries by approximately 12.5 million farms, totaling 178 million 60-kg bags in 2023. With annual demand 
+growing at around 2-2.5%, primarily due to increased consumption in emerging markets, coffee plays a key socio-economic role in developing regions. For 
+African nations like Ethiopia, Uganda, and Côte d’Ivoire, coffee contributes significantly to export revenue, while the sector  predominantly  consists  of 
+smallholder farmers (95%), for whom coffee serves as a primary income source. 
+ 
+However,  African  coffee  production  faces  numerous challenges,  including  price  fluctuations,  climate  change,  and  inadequate  infrastructure.  The  sector  is 
+particularly vulnerable to climate impacts, as shifts in temperature and precipitation affect crop quality and yield. To address these challenges, investments 
+along the value chain, sustainable and climate-smart agricultural practices are increasingly critical, with government policies playing a vital role in mobilizing 
+domestic  and  international  climate  finance.  This  dynamic  was  spotlighted  during  the  2023  G25  Africa  Coffee  Summit  in  Kampala,  under  the  theme 
+"Transforming the African Coffee Sector through Value Addition," promoting coffee as a strategic commodity within the African Union's Agenda 2063. 
+A key structural challenge in implementing any efficient programme  is the fragmentation of knowledge: extensive studies, reports, and policy documents 
+exist, yet they remain scattered across institutions and inaccessible to key stakeholders. 
+ 
+Umbrella programme (ID 240091) - Advancing Climate-resilience and Transformation in African Coffee Programme (ACT Coffee Programme)  
+To foster global sustainable development and in response to African countries' requests, the Italian Government launched a UNIDO-led technical assistance 
+initiative for the African continent (ID 240091), which initially focuses on East Africa, targeting Ethiopia, Kenya, Tanzania, Uganda, and Malawi, with plans for 
+future expansion to all 25 coffee-producing countries across the continent.  
+ 
+In collaboration with entities like ICO (International Coffee Organization), IACO (Inter African Coffee Organization), the World Bank, the European Commission, 
+and  Cassa  Depositi  e  Prestiti  (CDP),  this  initiative  aims  to  strengthen  African  coffee  value  chains  through  resilience,  circularity,  equity,  and  efficiency.  By 
+integrating a mix of financial tools, such as concessional loans, grants, and support from the Italian Climate Fund, the initiative aligns with the IACO Kampala 
+Declaration (2023) and G7 commitments (2024), focusing on resilience and sustainability within the coffee sector. 
+ 
+The programme operates as a "one-stop-shop" for coffee-producing countries, featuring a five-pillar approach that addresses key industry challenges while 
+fostering  scalability  and  strategic  partnerships.  These  pillars  aim  to  strengthen  climate  resilience, promote  value  addition,  ensure  regulatory  compliance, 
+advance  research,  and  enhance  the  socio-economic well-being of those  involved  in  coffee  production,  while  integrating  key cross-cutting  themes  such  as 
+access to finance and digitalization. 
+ 
+
+ Page 3 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+1. Climate Pillar: The climate pillar seeks to balance increased production and quality improvements with circular and regenerative agricultural practices. This 
+involves conserving forests and prioritizing environmental care, while financing sustainable initiatives that boost yields such as promoting agro-forestry, soils 
+fertility management practices  and rejuvenating low-yielding plantations with improved climate resistant varieties. A primary objective is to equip coffee-
+growing  regions  to  adapt  to  climate  change,  ensuring  resilience  against  unpredictable  weather  and  ecological  changes.  Additionally,  this  pillar  supports 
+governments in implementing climate adaptation measures through investments from the Italian Climate Fund. 
+ 
+2. Value Addition: This pillar focuses on enhancing productivity, standards, and market access for coffee producers through strong institutional support. It 
+involves upskilling workers and establishing Coffee Training Centers that impart knowledge on best practices, innovation on product diversification (by circular 
+economy practices), and market trends. Furthermore, this pillar supports governments in establishing credit lines to drive impact investments throughout 
+the  coffee  value  chain,  addressing  economic,  social,  and  environmental  dimensions.  This  initiative  aims  to  enhance  sector  competitiveness  and  improve 
+product quality. 
+ 
+3. Compliance Pillar: As regulatory requirements intensify, coffee production must meet strict traceability and due diligence standards. The European Union's 
+Deforestation Regulation (EUDR), for example, prohibits imports of coffee from recently deforested land. Similarly, the Corporate Sustainability Due Diligence 
+Directive (CSDDD) requires businesses to respect human rights and protect the environment throughout their supply chains. Importing nations are increasingly 
+implementing such sustainability-focused regulatory frameworks. This pillar equips coffee institutions and smallholders to overcome technical and financial 
+barriers, enabling them to comply with these standards, secure market access, and adopt sustainable production practices. 
+ 
+4. Research Pillar: Aligned with initiatives like the EU’s DeSIRA Plus, this pillar promotes research and innovation in agriculture, targeting sustainable practices 
+and  improved  coffee  production  methods.  By  collaborating  with  local  coffee  research  institutes,  the  programme seeks  to  address  regional  challenges  in 
+productivity, quality, and socio-environmental impact, fostering the sector's long-term sustainability and competitiveness. 
+ 
+5. Social Pillar: The social pillar improves socio-economic conditions for coffee farmers, ensuring fair wages, resource access, and enhanced living standards. 
+It prioritizes eradicating child labor, reducing gender inequality, and empowering women farmers through training and support. Furthermore, it seeks to close 
+generational  gaps  by  engaging  younger  farmers  through  education  and  incentives,  fostering  a  sustainable  and  socially  inclusive  coffee  sector  for  future 
+generations. 
+ 
+While the programme will directly implement initiatives within the coordination services – supporting the Team Europe Initiative (TEI) on Coffee in Africa – 
+climate and value addition pillars, leveraging UNIDO’s mandate and expertise in the coffee sector, the remaining pillars will be addressed through strategic 
+coordination with the donor and development partners. 
+
+ Page 4 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+The ACT Programme will support the coordination mechanism on Coffee in Africa following the Team Europe approach (established under 240091), aiming 
+to coordinate EU and member states’ initiatives in the African coffee value chain. This, through diplomatic outreach,  will  mount  political  interest  and 
+awareness on African coffee, which, in turn, will increase the mobilization of public and private funds and it will support the creation of an enabling business 
+environment and trade linkages for coffee producing countries in Africa. This is also linked to the Global Gateway Flagship initiative to support the sustainable 
+development of the coffee sector. 
+ 
+In this context, the ACT Coffee Programme aims at creating an enabling environment and tools for knowledge sharing between actors, so to avoid duplication 
+of  studies  (and  therefore  a  waste  of  resources)  and  allow  informed  decision  making.  The  following  tools  will  support  the  coordination  of  European  and 
+international stakeholders’ efforts: 
+1) ACT Programme website: serving communication, outreach, and stakeholder engagement functions.  
+2) ACT Knowledge Platform: embedded within the website, providing structured, queryable, and trusted access to knowledge resources. This should be 
+driven by AI services and provided only to accredited programme’s partners. 
+ 
+3. Scope of the proposed contracted services 
+The purpose of this procurement is to contract a qualified service  provider to design, develop, and maintain an integrated digital ecosystem - including a 
+public website and an AI-powered knowledge platform - for the UNIDO ACT Coffee Programme, which supports sustainable coffee sector development across 
+Africa.  The solution will be composed of three interlinked components: 
+ 
+A. ACT Programme Website 
+The  ACT  Programme  website  will  serve  as  the  public-facing  communication  hub  of  the  Programme,  providing  visibility,  transparency,  and  stakeholder 
+engagement. It will also act as the gateway to the private Knowledge Platform accessible to accredited partners. 
+The contractor shall: 
+• Design and develop a responsive, multilingual website aligned with UNIDO’s visual identity guidelines and accessibility standards. 
+• Structure the website into two distinct areas:  
+(a) Public Section: for general communication and outreach, presenting programme objectives, geographic coverage, partners, events, publications, 
+press releases, and contact information. 
+(b) Private Section (Partner Access): a secure access area for accredited partners, providing entry to the Knowledge Platform and internal resources. 
+• Ensure the possibility of integration of dynamic content, such as news, interactive maps, photos videos and document libraries, with a user-
+friendly content management system allowing ACT staff to update information independently. 
+
+ Page 5 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+• Build in analytics and SEO functionalities to track engagement, visits, and downloads. 
+• Guarantee data security and hosting reliability, following UNIDO IT standards and GDPR compliance. 
+• Develop the architecture so that the website structure remains adaptable, enabling the future addition of new regional pages, projects, or 
+communication campaigns without major reprogramming. 
+ 
+B. ACT Coffee Knowledge Platform 
+The Knowledge Platform represents the core institutional intelligence system of the ACT Programme. It aims to make research, reports, and policy materials 
+on African coffee value chains discoverable, navigable, and trusted.  
+It  will  be  an  interactive  tool  that  stakeholders  can  use  to  get  answers  from  trusted  sources  (pre-selected  by  ACT  partners  and  major  coffee  experts  and 
+research institutions) through natural language queries. The contractor shall: 
+• Develop an AI-powered, knowledge-based platform that consolidates and structures dispersed resources from ACT resources that comes from various 
+institutions, ensuring semantic connections between topics, stakeholders, and regions. 
+• Enable semantic search and conversational query interfaces to retrieve relevant content in natural language (e.g. “what are the main takeaways from 
+climate models in Uganda and how do they impact coffee growth”) 
+• Ensure user authentication and tiered access control (e.g., UNIDO staff, partner institutions, researchers), with activity logs and user management 
+dashboards. 
+• Implement a modular design to allow the platform’s future replication for other agricultural value chains or UNIDO programmes. 
+• Guarantee a secure backup and storage strategy integrated with UNIDO’s SharePoint/OneDrive environment. 
+The Knowledge Platform should ultimately become a living institutional memory, allowing governments, donors, and research institutions to act on reliable 
+evidence rather than duplicating studies or interventions. 
+ 
+C. Maintenance, Support, and Capacity Building 
+• Provide ongoing content updates and technical maintenance and helpdesk support for a minimum of thirty-six (36) months post-deployment. 
+• Conduct  training  sessions  for  ACT  Programme  staff  and  selected  partners  on  content  management,  data  uploading (mainly  for  the  knowledge 
+platform), and platform functionalities. 
+• Offer flexible post-launch support for adjusting the website structure, adding modules, or updating workflows in response to Programme evolution. 
+ 
+ 
+
+ Page 6 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+ 
+D. Methodology 
+Interoperability and Integration Requirements: 
+• The solution must adopt open, well-documented standards to ensure long-term maintainability and technology neutrality. 
+• Hosting and maintenance solutions should prioritize cloud-based, secure environments, ideally within UNIDO’s approved infrastructure or equivalent 
+trusted providers. 
+ 
+Tasks 1 -3 are expected to be completed within 12 weeks from contract signature. Task 4 is expected to be delivered for at least 36 months after completion 
+of tasks 1-3.  
+ 
+The activities may be carried out from the bidder’s usual place of operation (remote, office-based, etc.), according to their standard business arrangements. 
+However,  regular  in-person  meetings  with  the  ACT  team  are  encouraged  to  support  implementation,  user  training,  feedback  collection,  and  iterative 
+improvements of the tools. 
+ 
+4. General time schedule 
+Tasks 
+Duration in ☒ Weeks ☐ Months ☐ Quarters  ☐ Other 
+ 1 2 3 4 5 6 7 8 9 10 11 12 
+1. Enabling activity: 
+Inception Report, Work plan, technical specifications, and timeline 
+ 
+            
+2. ACT Website:  
+2.1 Prototype - including architecture, design mock-up 
+            
+2.2 Inclusion of preliminary content with communication expert             
+2.3 Regular revision of contents             
+3. Knowledge Platform 
+3.1 Knowledge Platform Prototype  
+            
+3.2 Testing updates with project partners (external)             
+
+ Page 7 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+3.3 Final integration of the platform within the website accessible to the public             
+4. Long-Term Maintenance and content update 
+Ongoing content updates and technical maintenance and helpdesk support are provided for 36 months after the website and platform launch (expected after 
+12 weeks of contract signature as per above table).  
+ 
+5. Deliverables 
+Deliverable Due Date / Not later than / Within  
+A. Enabling activity.  
+Inception Report, Work plan, technical specifications, and timeline. 
+30 days from the date of signed contract  
+B. ACT Website:  
+2.1 Prototype - including architecture, design mock-up. 
+60 days from the date of signed contract 
+2.2 Inclusion of preliminary content with communication expert. 90 days from the date of signed contract 
+2.3 Regular revision of contents. 
+ 
+Regular  
+C. Knowledge Platform: 
+3.1 Knowledge Platform Prototype. 
+30 days from the date of signed contract 
+3.2 Testing updates with project partners (external). 60 days from the date of signed contract 
+3.3 Final integration of the platform within the website accessible to the public. 90 days from the date of signed contract 
+E. Long-term Maintenance and content update:  
+4.1 Provide full technical documentation, source codes, system manuals, and architecture diagrams to UNIDO. 
+4.2 Technical maintenance and helpdesk support shall be provided for 36 months after the website and platform 
+launch. 
+4.3 The Contractor shall provide ongoing content updates at a frequency of 2 updates per month for a period of 
+36 months  following  the  launch  of  the  website  and  platform.  In  addition,  the  Contractor  shall provide  3 
+supplementary content updates per calendar year.  
+4.4. The  Contractor  shall  also  provide  a  unit  price  quotation  for  any  additional content  update  beyond  those 
+specified herein. 
+ 
+Upon completion of the project 
+ 
+
+ Page 8 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+All supporting documents/reports accompanying tools (main deliverables) will be provided to UNIDO with one (1) electronic copy, consisting of the following 
+electronic files: 
+• PDF file 
+• Original work files (WORD, POWER POINT, EXCEL, etc.) 
+• Photographs (as applicable) 
+ 
+The electronic copy shall be provided via e-mail and all deliverables and related documents shall be provided in English. An electronic training guide or manual, 
+clearly outlining the procedures for updating content and performing minor modifications, must be provided and updated in-line with system version changes 
+to support operational continuity and value for money. 
+ 
+6. Personnel required 
+The selection of the required personnel to complete the activities highlighted in this ToR is to be done by the supplier in line with the minimum requirements 
+set below:  
+ 
+Title Area of expertise / Specialization Years of experience 
+Digital Solutions 
+Architect 
+• Master’s degree in computer science, Information Systems, or related fields. 
+• At least 3 years of professional experience in designing and deploying integrated digital platforms, preferably 
+for international development, public sector clients or international companies. 
+• Proven expertise in modular architecture, cloud-based systems 
+• Experience in integrating AI tools with institutional environments (e.g., SharePoint, OneDrive). 
+• Proven ability to structure and manage large-scale knowledge repositories with tiered access and user activity 
+tracking. 
+3 years 
+Web  Developer  / 
+UX Designer 
+• Bachelor’s degree in web development, Graphic Design, or related disciplines. 
+• At least 3 years of experience in developing responsive, multilingual websites with secure access layers and 
+dynamic content integration. 
+• Demonstrated skills in UI/UX design, accessibility standards. 
+• Familiarity with UN or international organization branding and communication standards is an asset. 
+3 years 
+ 
+
+ Page 9 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+Within UNIDO and the ACT Programme, the Senior Communication Expert will be responsible for supplying the initial content, determining update intervals, 
+and maintaining content accuracy after delivery. Ongoing content updates and maintenance are part of the contract. 
+ 
+7. Language requirements 
+The contractor’s proposed personnel should be fluent, both spoken and written in English. 
+Reporting language: ☒ same as above  
+ 
+8. Currency of offer 
+Offers should be in Euro without VAT/Tax. The offer shall be valid for a period of at least ninety (90) days. 
+ 
+9. Qualification requirements and evaluation criteria 
+Failure to meet mandatory requirements will lead to disqualification and rejection of the offer. 
+ 
+REQUIRED? SPECIFIC REQUIREMENT TO QUALIFY 
+Qualification requirements 
+MANDATORY Legal Authorization to Enter into a Contract, Demonstrated by Submission of a Certificate of Incorporation, Partnership Agreement, Joint 
+Venture/Consortium Agreement, or Other Relevant Legal Documents Establishing the Company’s Legal Status. 
+MANDATORY Completeness  of  Documentation  (Including  Submission  of  Statement  of  Confirmation  Form,  UNIDO  Bidder  Registration  Form,  and 
+Responses to Qualification Questions). 
+MANDATORY Submission of a Duly Completed Bank Information Form (BIF): The BIF must clearly state a bank account name that exactly corresponds to 
+the Bidder’s registered business name, as reflected in the Certificate of Incorporation or Business Registration. Bank accounts held by third 
+parties are not acceptable. 
+Y ☒ N ☐ 
+Licenses and authorization to perform the required services/work in country of residence. 
+Organizational requirements 
+Y ☒ N ☐ 
+Minimum no. years of existence and/or since establishment: 3 years. 
+Financial requirements 
+Y ☒ N ☐ 
+Financial statements for the past 3 years or for the period the bidder has been in business. 
+
+ Page 10 of 10 UNIDO SAP Project ID: 240091  
+  UNIDO RFQ No. 7000008204 
+ 
+DISCLAIMER: All information, figures and data presented in this Terms of Reference are the property of UNIDO and protected by copyrights. No part or parts of this document shall be used for purposes other than preparing the proposal. 
+ 
+REQUIRED? SPECIFIC REQUIREMENT TO QUALIFY 
+Y ☒ N ☐ 
+A minimum solvency ratio (ratio of current assets to current liabilities) must be more than 0.5. 
+Y ☒ N ☐ 
+The average annual turnover for the past 3 years must be minimum EUR 100,000.00 
+Technical evaluation criteria 
+Y ☒ N ☐ 
+Compliance with requirements is demonstrated in the proposal. 
+Y ☒ N ☐ 
+Completeness of technical documentations. 
+Y ☒ N ☐ 
+Proposal complies with the general time schedule. 
+Y ☒ N ☐ 
+Detailed work plan to reach scope of services. 
+Y ☒ N ☐ 
+Technical experience and educational qualification of proposed personnel to be evaluated based on the submitted curriculum vitae against 
+the performance requirements defined in the tender documents. 
+Y ☒ N ☐ 
+Supplier’s management and organizational structure provide clear evidence of ability to carry out the contract, availability of facilities to 
+complete the contract on time and in the quality required. 
+Y ☒ N ☐ 
+Completion of Annex 1: Detailed Cost Breakdown (See “Bidder Documents - TO BE COMPLETED” Folder) 
+ 
